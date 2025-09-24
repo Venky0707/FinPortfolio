@@ -1,0 +1,14 @@
+.chart-wrapper {
+    width: 100%;
+    max-width: 300px;
+    /* smaller width */
+    height: 250px;
+    /* smaller height */
+    margin: 0 auto;
+    /* center horizontally */
+}
+
+canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
